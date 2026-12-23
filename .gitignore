@@ -1,6 +1,0 @@
-*.app
-*.zip
-.DS_Store
-# Vaults, backups and exports never belong here
-*.json
-*export*.txt
